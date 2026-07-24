@@ -49,24 +49,38 @@ export function Navbar() {
       )}
     >
       <div className="container-page flex h-20 items-center justify-between">
-        <Link
-          href="/"
-          className="flex items-center gap-3 font-display text-lg text-navy"
-        >
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-navy text-cream">
-            <span className="font-display text-base italic">S</span>
+        <Link href="/" className="flex shrink-0 items-center gap-3">
+          <span className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/logo.png"
+              alt={site.name}
+              className="h-full w-full object-cover"
+            />
           </span>
-          <span className="hidden sm:inline">{site.name}</span>
-          <span className="sm:hidden">{site.shortName}</span>
+          <span className="hidden flex-col leading-tight sm:flex">
+            <span className="font-display text-base text-navy">
+              South Windsor
+            </span>
+            <span className="text-[11px] font-semibold uppercase tracking-wider text-sage">
+              Wellness Initiative
+            </span>
+          </span>
+          <span className="font-display text-lg text-navy sm:hidden">
+            {site.shortName}
+          </span>
         </Link>
 
-        <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
+        <nav
+          className="hidden items-center gap-5 xl:flex"
+          aria-label="Primary"
+        >
           {primaryNav.map((item) => (
             <Link
               key={item.href}
               href={item.href}
               className={cn(
-                "relative text-sm font-medium text-ink-soft transition-colors hover:text-navy",
+                "relative whitespace-nowrap text-sm font-medium text-ink-soft transition-colors hover:text-navy",
                 pathname === item.href && "text-navy",
               )}
             >
@@ -106,7 +120,7 @@ export function Navbar() {
           <Button
             href="/join"
             size="sm"
-            className="ml-2 hidden lg:inline-flex"
+            className="ml-2 hidden shrink-0 whitespace-nowrap xl:inline-flex"
           >
             Get Involved
           </Button>
@@ -115,7 +129,7 @@ export function Navbar() {
             type="button"
             onClick={() => setMobileOpen(true)}
             aria-label="Open menu"
-            className="ml-1 flex h-10 w-10 items-center justify-center rounded-full text-navy hover:bg-navy/[0.06] lg:hidden"
+            className="ml-1 flex h-10 w-10 items-center justify-center rounded-full text-navy hover:bg-navy/[0.06] xl:hidden"
           >
             <Menu className="h-6 w-6" />
           </button>
