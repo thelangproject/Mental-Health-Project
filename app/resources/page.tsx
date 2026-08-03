@@ -17,7 +17,7 @@ export default function ResourcesPage() {
       <PageHeader
         eyebrow="Resource Library"
         title="Practical support for the things students are actually facing."
-        description="Ten guides, written to be useful — not just aware. Each one includes real tips, trusted places to learn more, and how to find support at school."
+        description="Ten guides, written to be useful, not just aware. Each one includes real tips, trusted places to learn more, and how to find support at school."
       />
 
       <Section>
@@ -26,7 +26,7 @@ export default function ResourcesPage() {
 
       <CtaBanner
         title="Not sure where to start?"
-        description="If something feels urgent, don't wait to search — go straight to our Get Help page for immediate, confidential support."
+        description="If something feels urgent, don't wait to search. Go straight to our Get Help page for immediate, confidential support."
         primary={{ label: "Get Help Now", href: "/get-help" }}
         secondary={{ label: "Anonymous Check-In", href: "/check-in" }}
       />

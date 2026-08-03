@@ -36,7 +36,7 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="Contact"
         title="We'd love to hear from you."
-        description="Questions, ideas, partnership inquiries, or just want to say hello — reach out any time."
+        description="Questions, ideas, partnership inquiries, or just want to say hello, reach out any time."
       />
 
       <Section>

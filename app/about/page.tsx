@@ -23,7 +23,7 @@ const challenges = [
   {
     title: "Resources exist, but they're hard to find",
     description:
-      "Counselors, psychologists, and hotlines are available — but most students don't know how to access them, or what happens if they do.",
+      "Counselors, psychologists, and hotlines are available, but most students don't know how to access them, or what happens if they do.",
   },
   {
     title: "Pressure is coming from every direction",
@@ -33,7 +33,7 @@ const challenges = [
   {
     title: "Student voices rarely reach decision-makers",
     description:
-      "The people best positioned to describe what students need — students themselves — are rarely the ones in the room when policy gets made.",
+      "The people best positioned to describe what students need (students themselves) are rarely the ones in the room when policy gets made.",
   },
 ];
 
@@ -43,7 +43,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="About Us"
         title="A student-led response to a challenge students know best."
-        description="The South Windsor Wellness Initiative exists because students noticed a gap — between the support that's available and the support students actually know how to reach — and decided to help close it."
+        description="The South Windsor Wellness Initiative exists because students noticed a gap (between the support that's available and the support students actually know how to reach) and decided to help close it."
       />
 
       {/* Who we are / why */}
@@ -64,7 +64,7 @@ export default function AboutPage() {
               <p>
                 The South Windsor Wellness Initiative connects students with
                 trustworthy information, with the professionals already
-                working in our school, and with each other — through
+                working in our school, and with each other, through
                 resources, interviews, anonymous check-ins, and community
                 action.
               </p>
@@ -84,15 +84,15 @@ export default function AboutPage() {
             </h2>
             <div className="mt-6 space-y-4 text-lg leading-relaxed text-ink-soft">
               <p>
-                Adults who work with students — counselors, psychologists,
-                teachers — bring expertise we deeply rely on. But there&apos;s
+                Adults who work with students (counselors, psychologists,
+                teachers) bring expertise we deeply rely on. But there&apos;s
                 a layer only students can see: what it actually feels like to
                 sit through a stressful week, what language feels natural to
                 use, and what would genuinely make a difference.
               </p>
               <p>
                 That&apos;s why this initiative is student-led. We&apos;re not
-                trying to replace professional expertise — we&apos;re trying
+                trying to replace professional expertise. We&apos;re trying
                 to make sure the student perspective has a real, organized
                 voice in how our school approaches mental health.
               </p>
@@ -138,7 +138,7 @@ export default function AboutPage() {
             Where we&apos;re headed, one phase at a time.
           </h2>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-soft">
-            This initiative is designed to grow — from resources and
+            This initiative is designed to grow, from resources and
             conversations today, toward research and advocacy that can
             genuinely shape how our school supports student wellbeing.
           </p>
@@ -214,7 +214,7 @@ export default function AboutPage() {
 
       <CtaBanner
         title="Want to help build what comes next?"
-        description="Whether it's an idea, an hour of your time, or a professional connection — there's a place for you in this initiative."
+        description="Whether it's an idea, an hour of your time, or a professional connection, there's a place for you in this initiative."
         primary={{ label: "Join the Initiative", href: "/join" }}
         secondary={{ label: "Meet Our Experts", href: "/interviews" }}
       />

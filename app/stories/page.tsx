@@ -19,7 +19,7 @@ export default function StoriesPage() {
       <PageHeader
         eyebrow="Student Stories"
         title="Real experiences, shared anonymously, in the hope they help someone else."
-        description="Every story here has had identifying details removed or changed. What's left is honest — the hard parts and the parts that gave people hope."
+        description="Every story here has had identifying details removed or changed. What's left is honest: the hard parts and the parts that gave people hope."
       />
 
       <Section>
@@ -79,7 +79,7 @@ export default function StoriesPage() {
       <CtaBanner
         eyebrow="Your Story Matters Too"
         title="Have something you'd want another student to hear?"
-        description="You can share your own experience anonymously — it might be exactly what someone else needs to read."
+        description="You can share your own experience anonymously. It might be exactly what someone else needs to read."
         primary={{ label: "Share Anonymously", href: "/check-in" }}
       />
     </>

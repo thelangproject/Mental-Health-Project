@@ -15,7 +15,7 @@ export default function CheckInPage() {
       <PageHeader
         eyebrow="Anonymous Check-In"
         title="How are you doing, really?"
-        description="This short, anonymous check-in takes about two minutes. There's no wrong answer — sharing what's going on is a meaningful first step."
+        description="This short, anonymous check-in takes about two minutes. There's no wrong answer. Sharing what's going on is a meaningful first step."
       />
       <Container className="max-w-3xl py-16 md:py-20">
         <CheckInForm />

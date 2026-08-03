@@ -17,7 +17,7 @@ const pillars = [
     icon: BookOpen,
     title: "Educate",
     description:
-      "A growing library of student-friendly resources on stress, anxiety, sleep, and more — written to be useful, not just aware.",
+      "A growing library of student-friendly resources on stress, anxiety, sleep, and more, written to be useful, not just aware.",
   },
   {
     icon: Users,
@@ -29,7 +29,7 @@ const pillars = [
     icon: Megaphone,
     title: "Empower",
     description:
-      "A platform for student voices — from anonymous check-ins to research shared with school administration and the Board of Education.",
+      "A platform for student voices, from anonymous check-ins to research shared with school administration and the Board of Education.",
   },
 ];
 

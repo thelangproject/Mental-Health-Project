@@ -35,7 +35,7 @@ export function NewsletterForm({ dark = false }: { dark?: boolean }) {
         )}
       >
         <CheckCircle2 className="h-4 w-4 text-sage" />
-        You&apos;re on the list — thank you!
+        You&apos;re on the list. Thank you!
       </p>
     );
   }

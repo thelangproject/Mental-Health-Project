@@ -21,7 +21,7 @@ function InstagramGlyph() {
 }
 
 // This footer is intentionally a fixed dark navy band in both light and
-// dark theme (a deliberate accent, like the CTA banner) — it uses literal
+// dark theme (a deliberate accent, like the CTA banner). It uses literal
 // hex values rather than the adaptive navy/cream tokens, which flip in
 // dark mode so headings and surfaces stay legible on the page itself.
 export function Footer() {
@@ -42,7 +42,7 @@ export function Footer() {
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#faf8f3]/70">
               A student-led initiative connecting South Windsor students with
               mental health resources, expert voices, and meaningful ways to
-              support one another — because every student deserves to feel
+              support one another, because every student deserves to feel
               heard, supported, and empowered.
             </p>
             <div className="mt-6 flex items-center gap-3">
@@ -86,8 +86,8 @@ export function Footer() {
             In a crisis? Call or text{" "}
             <a href="tel:988" className="underline underline-offset-2">
               988
-            </a>{" "}
-            — available 24/7.
+            </a>
+            , available 24/7.
           </p>
         </div>
       </Container>

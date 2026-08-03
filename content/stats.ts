@@ -5,7 +5,7 @@ export interface Stat {
   description: string;
 }
 
-// Honest, current figures reflecting where the initiative stands today —
+// Honest, current figures reflecting where the initiative stands today,
 // not projected or aspirational numbers. Updated as the initiative grows.
 export const currentStats: Stat[] = [
   {

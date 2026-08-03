@@ -52,7 +52,7 @@ export function Hero() {
             className="mt-7 max-w-xl text-lg leading-relaxed text-ink-soft md:text-xl"
           >
             Supporting student wellbeing through education, expert voices,
-            and meaningful action — led by South Windsor students, guided by
+            and meaningful action, led by South Windsor students, guided by
             trusted professionals.
           </motion.p>
 

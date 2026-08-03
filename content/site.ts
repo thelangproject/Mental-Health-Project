@@ -43,6 +43,6 @@ export const footerLinks = {
   help: [
     { label: "Get Help Now", href: "/get-help" },
     { label: "988 Suicide & Crisis Lifeline", href: "tel:988" },
-    { label: "Crisis Text Line — Text HOME to 741741", href: "sms:741741" },
+    { label: "Crisis Text Line: Text HOME to 741741", href: "sms:741741" },
   ],
 };

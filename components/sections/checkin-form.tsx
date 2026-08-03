@@ -100,7 +100,7 @@ export function CheckInForm() {
         </p>
         <p className="mx-auto mt-4 max-w-md text-xs leading-relaxed text-ink-soft">
           If anything feels urgent right now, please don&apos;t wait for a
-          response here — call or text{" "}
+          response here. Call or text{" "}
           <a href="tel:988" className="font-semibold text-blue">
             988
           </a>{" "}
@@ -117,7 +117,7 @@ export function CheckInForm() {
           <Lock className="mt-0.5 h-5 w-5 shrink-0 text-blue" />
           <p className="text-sm leading-relaxed text-ink-soft">
             <strong className="text-navy">Your privacy matters.</strong> This
-            check-in is anonymous by default — we don&apos;t collect your name
+            check-in is anonymous by default. We don&apos;t collect your name
             or identify you unless you choose to share contact information for
             a follow-up. Responses are reviewed by our team to understand what
             students need; they are not monitored in real time, so please use
@@ -163,12 +163,12 @@ export function CheckInForm() {
         <label htmlFor="stressors" className="font-display text-xl text-navy">
           What has been most stressful recently?
         </label>
-        <p className="mt-1 text-sm text-ink-soft">Optional — share as much or as little as you&apos;d like.</p>
+        <p className="mt-1 text-sm text-ink-soft">Optional: share as much or as little as you&apos;d like.</p>
         <textarea
           id="stressors"
           rows={5}
           {...register("stressors")}
-          placeholder="You can write freely here — this is a safe, judgment-free space."
+          placeholder="You can write freely here. This is a safe, judgment-free space."
           className="mt-3 w-full rounded-2xl border border-blue-mist bg-cream/60 p-4 text-sm text-ink outline-none transition focus:border-blue-soft"
         />
       </div>

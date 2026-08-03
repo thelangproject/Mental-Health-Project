@@ -28,7 +28,7 @@ const process = [
     icon: FileSearch,
     title: "Analyze",
     description:
-      "Responses are reviewed alongside our partner mental health professionals to identify genuine patterns — not just loud opinions.",
+      "Responses are reviewed alongside our partner mental health professionals to identify genuine patterns, not just loud opinions.",
   },
   {
     icon: Presentation,
@@ -44,7 +44,7 @@ export default function ResearchPage() {
       <PageHeader
         eyebrow="Research & Advocacy"
         title="Turning student voices into findings school leadership can act on."
-        description="Our goal is to make student experience visible — through anonymous data, careful analysis, and recommendations presented directly to the people who can act on them."
+        description="Our goal is to make student experience visible: through anonymous data, careful analysis, and recommendations presented directly to the people who can act on them."
       />
 
       <Section>
@@ -77,8 +77,8 @@ export default function ResearchPage() {
             This is how findings will be presented.
           </h2>
           <p className="mt-4 max-w-2xl text-ink-soft">
-            Our first schoolwide anonymous survey hasn&apos;t launched yet —
-            the charts below use sample data to preview the format our real
+            Our first schoolwide anonymous survey hasn&apos;t launched yet.
+            The charts below use sample data to preview the format our real
             findings will take once it does. When results are in, this page
             will be updated with our actual, published data.
           </p>
@@ -127,7 +127,7 @@ export default function ResearchPage() {
               </p>
               <p>
                 We&apos;ll report both what students told us and the limits of
-                what a student-run survey can measure — because credibility
+                what a student-run survey can measure, because credibility
                 matters more to us than a dramatic headline.
               </p>
             </div>
@@ -146,7 +146,7 @@ export default function ResearchPage() {
               <p>
                 That report will be shared with South Windsor school
                 administration and, ultimately, presented to the Board of
-                Education — with the goal of turning student input into
+                Education, with the goal of turning student input into
                 concrete action.
               </p>
             </div>
@@ -157,7 +157,7 @@ export default function ResearchPage() {
       <CtaBanner
         eyebrow="Add Your Voice"
         title="Our research is only as good as the input we get."
-        description="Share how you're doing through our anonymous check-in — it directly shapes what we bring to school leadership."
+        description="Share how you're doing through our anonymous check-in. It directly shapes what we bring to school leadership."
         primary={{ label: "Anonymous Check-In", href: "/check-in" }}
       />
     </>

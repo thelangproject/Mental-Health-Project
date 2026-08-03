@@ -56,7 +56,7 @@ export function ContactForm() {
           Message sent.
         </h2>
         <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-ink-soft">
-          Thank you for reaching out — we&apos;ll respond as soon as we can.
+          Thank you for reaching out. We&apos;ll respond as soon as we can.
         </p>
       </motion.div>
     );

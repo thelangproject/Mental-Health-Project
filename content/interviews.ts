@@ -30,11 +30,11 @@ export const interviews: Interview[] = [
     questions: [
       {
         q: "What's the biggest misconception students have about your role?",
-        a: "That we're only involved once something has gone seriously wrong. In practice, a huge part of the job is early support — helping a student manage a rough patch before it becomes a bigger issue. You don't need a crisis to justify a conversation.",
+        a: "That we're only involved once something has gone seriously wrong. In practice, a huge part of the job is early support: helping a student manage a rough patch before it becomes a bigger issue. You don't need a crisis to justify a conversation.",
       },
       {
         q: "What does a first meeting with a school psychologist usually look like?",
-        a: "Much less formal than people expect. It's a conversation — what's going on, what's been hard lately, what would help. There's no test, no judgment, and nothing gets shared with parents or teachers without the student knowing, except in situations involving safety.",
+        a: "Much less formal than people expect. It's a conversation: what's going on, what's been hard lately, what would help. There's no test, no judgment, and nothing gets shared with parents or teachers without the student knowing, except in situations involving safety.",
       },
       {
         q: "What would you want every student to know?",
@@ -49,14 +49,14 @@ export const interviews: Interview[] = [
     organization: "Fairview Regional School District",
     initials: "MD",
     summary:
-      "On the difference between academic counseling and emotional support — and why students often don't realize they can ask for both.",
+      "On the difference between academic counseling and emotional support, and why students often don't realize they can ask for both.",
     quote:
       "Come see us about the class you're struggling in and the thing that's actually keeping you up at night. It's usually the same conversation.",
     date: "October 2025",
     questions: [
       {
         q: "How do you divide your time between academics and emotional support?",
-        a: "In reality, they're rarely separate. A student who comes in about a scheduling conflict often ends up talking about something much bigger — family stress, a friendship falling apart, anxiety about the future. We're trained to hold space for both.",
+        a: "In reality, they're rarely separate. A student who comes in about a scheduling conflict often ends up talking about something much bigger: family stress, a friendship falling apart, anxiety about the future. We're trained to hold space for both.",
       },
       {
         q: "What keeps students from reaching out?",
@@ -77,12 +77,12 @@ export const interviews: Interview[] = [
     summary:
       "Practical guidance for students who are worried about a friend, including what to say, what not to promise, and when to involve an adult.",
     quote:
-      "You are not responsible for saving your friend. You are responsible for getting them to someone who can help — and that's enough.",
+      "You are not responsible for saving your friend. You are responsible for getting them to someone who can help, and that's enough.",
     date: "November 2025",
     questions: [
       {
         q: "What should a student do if a friend confides something serious?",
-        a: "Listen without panicking, and resist the urge to promise secrecy no matter what. Say something like, 'I care about you too much to keep this to myself — let's go talk to someone together.' Then follow through by getting a trusted adult involved.",
+        a: "Listen without panicking, and resist the urge to promise secrecy no matter what. Say something like, 'I care about you too much to keep this to myself. Let's go talk to someone together.' Then follow through by getting a trusted adult involved.",
       },
       {
         q: "What's a common mistake well-meaning friends make?",
@@ -90,7 +90,7 @@ export const interviews: Interview[] = [
       },
       {
         q: "What would you say to a student who feels guilty for 'telling on' a friend?",
-        a: "That getting an adult involved isn't betrayal — it's often the most caring thing you can do. Almost every student who's been through this later says they're relieved someone stepped in.",
+        a: "That getting an adult involved isn't betrayal. It's often the most caring thing you can do. Almost every student who's been through this later says they're relieved someone stepped in.",
       },
     ],
   },

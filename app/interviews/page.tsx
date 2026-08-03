@@ -20,12 +20,12 @@ export default function InterviewsPage() {
       <PageHeader
         eyebrow="Expert Interviews"
         title="In their own words: the professionals supporting our students."
-        description="We sit down with school psychologists, counselors, and mental health professionals to make their expertise more accessible — and to show what actually happens when a student reaches out."
+        description="We sit down with school psychologists, counselors, and mental health professionals to make their expertise more accessible, and to show what actually happens when a student reaches out."
       >
         <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-blue-soft/50 bg-cream/70 px-4 py-2 text-xs text-ink-soft">
           <span className="h-1.5 w-1.5 rounded-full bg-sage" />
           These founding conversations establish our interview format. More
-          are launching this year — including our first video interviews.
+          are launching this year, including our first video interviews.
         </div>
       </PageHeader>
 

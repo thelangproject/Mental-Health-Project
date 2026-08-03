@@ -30,7 +30,7 @@ export function ResourceLibraryGrid({ topics }: { topics: ResourceTopic[] }) {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           type="search"
-          placeholder="Search topics — e.g. sleep, stress, friendships…"
+          placeholder="Search topics, e.g. sleep, stress, friendships…"
           aria-label="Search resource library"
           className="w-full rounded-full border border-blue-mist bg-cream/70 py-3 pl-11 pr-4 text-sm text-ink outline-none transition focus:border-blue-soft"
         />

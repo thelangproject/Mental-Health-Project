@@ -26,7 +26,7 @@ const opportunities = [
     icon: Sparkles,
     title: "Mental Health Awareness Month",
     description:
-      "Help plan and run schoolwide activities every May — hallway displays, daily resources, and a community wellness fair.",
+      "Help plan and run schoolwide activities every May: hallway displays, daily resources, and a community wellness fair.",
   },
   {
     icon: Mic,
@@ -48,7 +48,7 @@ export default function ImpactPage() {
       <PageHeader
         eyebrow="Community Impact"
         title="Small actions, done consistently, build a healthier school culture."
-        description="From card-making drives to schoolwide wellness fairs, here's how students are already showing up — and how you can join in."
+        description="From card-making drives to schoolwide wellness fairs, here's how students are already showing up, and how you can join in."
       />
 
       <Section>
@@ -108,7 +108,7 @@ export default function ImpactPage() {
             What we&apos;re working toward.
           </h2>
           <p className="mt-4 max-w-2xl text-ink-soft">
-            These are targets, not results yet — a clear, honest picture of
+            These are targets, not results yet: a clear, honest picture of
             what we hope this first year will look like.
           </p>
         </Reveal>
@@ -119,7 +119,7 @@ export default function ImpactPage() {
 
       <CtaBanner
         title="Ready to make an impact?"
-        description="Join a card-making drive, help plan an event, or bring your own idea — every bit of involvement helps."
+        description="Join a card-making drive, help plan an event, or bring your own idea. Every bit of involvement helps."
         primary={{ label: "Join the Initiative", href: "/join" }}
       />
     </>

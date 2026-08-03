@@ -18,7 +18,7 @@ const steps = [
   {
     title: "Pick someone you trust",
     description:
-      "A school counselor, psychologist, nurse, teacher, coach, or family member. It doesn't have to be perfect — it just has to be someone you feel okay talking to.",
+      "A school counselor, psychologist, nurse, teacher, coach, or family member. It doesn't have to be perfect. It just has to be someone you feel okay talking to.",
   },
   {
     title: "Say as little or as much as you want",
@@ -28,7 +28,7 @@ const steps = [
   {
     title: "Let them guide the next step",
     description:
-      "They'll help you figure out what kind of support makes sense — a follow-up conversation, a referral, or just knowing someone's there.",
+      "They'll help you figure out what kind of support makes sense: a follow-up conversation, a referral, or just knowing someone's there.",
   },
 ];
 
@@ -36,7 +36,7 @@ const counselorSteps = [
   {
     title: "It starts as a conversation",
     description:
-      "No forms, no diagnosis, no pressure — just a conversation about what's going on and what would help.",
+      "No forms, no diagnosis, no pressure, just a conversation about what's going on and what would help.",
   },
   {
     title: "It's confidential",
@@ -46,7 +46,7 @@ const counselorSteps = [
   {
     title: "You decide what happens next",
     description:
-      "That might mean a single conversation, ongoing check-ins, or a referral to an outside professional — together, you'll figure out what fits.",
+      "That might mean a single conversation, ongoing check-ins, or a referral to an outside professional. Together, you'll figure out what fits.",
   },
 ];
 
@@ -56,7 +56,7 @@ export default function GetHelpPage() {
       <PageHeader
         eyebrow="Get Help"
         title="If you need support right now, you're in the right place."
-        description="Whether it's urgent or something you've been carrying quietly for a while, here's exactly how to find support — at school, in our community, and in a crisis."
+        description="Whether it's urgent or something you've been carrying quietly for a while, here's exactly how to find support: at school, in our community, and in a crisis."
       />
 
       {/* Crisis resources */}
@@ -124,7 +124,7 @@ export default function GetHelpPage() {
               <div className="flex gap-4">
                 <Users className="mt-1 h-5 w-5 shrink-0 text-blue" />
                 <p className="text-ink-soft">
-                  <strong className="text-navy">School counselors</strong> —
+                  <strong className="text-navy">School counselors</strong>:
                   for academic stress, family conflict, relationships, or just
                   needing someone to talk to.
                 </p>
@@ -132,8 +132,8 @@ export default function GetHelpPage() {
               <div className="flex gap-4">
                 <School className="mt-1 h-5 w-5 shrink-0 text-blue" />
                 <p className="text-ink-soft">
-                  <strong className="text-navy">School psychologists</strong>{" "}
-                  — for ongoing emotional support, and help understanding what
+                  <strong className="text-navy">School psychologists</strong>:
+                  for ongoing emotional support, and help understanding what
                   additional support might be right for you.
                 </p>
               </div>
@@ -142,8 +142,8 @@ export default function GetHelpPage() {
                 <p className="text-ink-soft">
                   <strong className="text-navy">
                     Student Assistance Counselor (SAC)
-                  </strong>{" "}
-                  — confidential support specifically focused on mental
+                  </strong>
+                  : confidential support specifically focused on mental
                   health and wellbeing.
                 </p>
               </div>
@@ -187,7 +187,7 @@ export default function GetHelpPage() {
       <CtaBanner
         eyebrow="Not Ready to Talk to Someone Yet?"
         title="Start with our anonymous check-in instead."
-        description="It's a private, low-pressure way to put into words what you're feeling — no names, no pressure."
+        description="It's a private, low-pressure way to put into words what you're feeling, no names, no pressure."
         primary={{ label: "Anonymous Check-In", href: "/check-in" }}
       />
     </>

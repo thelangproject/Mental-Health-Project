@@ -77,7 +77,7 @@ export const searchIndex: SearchItem[] = [
   })),
   ...interviews.map((interview) => ({
     title: interview.name,
-    description: `${interview.title} — ${interview.organization}`,
+    description: `${interview.title}, ${interview.organization}`,
     href: `/interviews/${interview.slug}`,
     group: "Expert Interviews",
   })),
