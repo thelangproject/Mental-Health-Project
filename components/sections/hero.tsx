@@ -1,7 +1,6 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/section";
 
@@ -71,23 +70,6 @@ export function Hero() {
           </motion.div>
         </div>
       </Container>
-
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1, duration: 0.8 }}
-        className="absolute inset-x-0 bottom-8 flex flex-col items-center gap-2 text-ink-soft/70"
-      >
-        <span className="text-[11px] uppercase tracking-[0.25em]">
-          Scroll
-        </span>
-        <motion.div
-          animate={{ y: [0, 6, 0] }}
-          transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
-        >
-          <ChevronDown className="h-4 w-4" />
-        </motion.div>
-      </motion.div>
     </section>
   );
 }
